@@ -1,4 +1,4 @@
-![image2](https://github.com/moevm/nosql2h19-museums/blob/master/Use_case/res.png)
+![image2](https://github.com/moevm/nosql2h19-museums/blob/master/Use_case/res1.png)
 
 # Сценарий использования – «Просмотр экспонатов (прямой переход)».
 
